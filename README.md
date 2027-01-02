@@ -6,16 +6,17 @@
 
 ## 当前状态
 
-- 最新版本：**`0.2.1`**（补丁修订 `r19`）
+- 最新版本：**`0.2.1`**（补丁修订 `r20`）
 - 最新摘要：全模式切换大幅提速接近秒切，并修复角色列表点击跳滚动条问题；语音接口改为大白话分块说明，未连上云端语音时红底白字明确提醒；同时包含软件更名「回声工坊：M」、独立热补丁分发、演出台录制关键帧与阿里云云端语音。
-- 完整便携包（回退源）：[MoWorkshop-0.2.1-portable.zip](https://github.com/118coder/TRPG-Replay-Generator-M/releases/download/v0.2.1/MoWorkshop-0.2.1-portable.zip)（110.01 MB）
+- 完整便携包（回退源）：[MoWorkshop-0.2.1-portable.zip](https://github.com/118coder/TRPG-Replay-Generator-M/releases/download/v0.2.1/MoWorkshop-0.2.1-portable.zip)（110.31 MB）
 - 更新清单：[`update-manifest.json`](https://raw.githubusercontent.com/118coder/TRPG-Replay-Generator-M-patches/main/update-manifest.json)
-- 最近同步：2027-01-02 09:35 UTC
+- 最近同步：2027-01-02 16:10 UTC
 
 ## 当前保留的补丁（最多 10 个）
 
 | 路径 | 补丁文件 | 大小 | SHA-256 |
 | --- | --- | ---: | --- |
+| `0.2.1-r19` → `0.2.1-r20` | [`MoWorkshop-patch-0.2.1-r19-to-0.2.1-r20.zip`](https://github.com/118coder/TRPG-Replay-Generator-M-patches/releases/download/patch-0.2.1-r19-to-0.2.1-r20/MoWorkshop-patch-0.2.1-r19-to-0.2.1-r20.zip) | 33.30 MB | `13ecea0f0286…` |
 | `0.2.1-r18` → `0.2.1-r19` | [`MoWorkshop-patch-0.2.1-r18-to-0.2.1-r19.zip`](https://github.com/118coder/TRPG-Replay-Generator-M-patches/releases/download/patch-0.2.1-r18-to-0.2.1-r19/MoWorkshop-patch-0.2.1-r18-to-0.2.1-r19.zip) | 33.04 MB | `574d3d574dfa…` |
 | `0.2.1-r17` → `0.2.1-r18` | [`MoWorkshop-patch-0.2.1-r17-to-0.2.1-r18.zip`](https://github.com/118coder/TRPG-Replay-Generator-M-patches/releases/download/patch-0.2.1-r17-to-0.2.1-r18/MoWorkshop-patch-0.2.1-r17-to-0.2.1-r18.zip) | 39 KB | `18870e85aac2…` |
 | `0.2.1-r16` → `0.2.1-r17` | [`MoWorkshop-patch-0.2.1-r16-to-0.2.1-r17.zip`](https://github.com/118coder/TRPG-Replay-Generator-M-patches/releases/download/patch-0.2.1-r16-to-0.2.1-r17/MoWorkshop-patch-0.2.1-r16-to-0.2.1-r17.zip) | 585 KB | `d328e6d35f27…` |
@@ -25,7 +26,6 @@
 | `0.2.1-r12` → `0.2.1-r13` | [`MoWorkshop-patch-0.2.1-r12-to-0.2.1-r13.zip`](https://github.com/118coder/TRPG-Replay-Generator-M-patches/releases/download/patch-0.2.1-r12-to-0.2.1-r13/MoWorkshop-patch-0.2.1-r12-to-0.2.1-r13.zip) | 9 KB | `f998253a86d7…` |
 | `0.2.1-r11` → `0.2.1-r12` | [`MoWorkshop-patch-0.2.1-r11-to-0.2.1-r12.zip`](https://github.com/118coder/TRPG-Replay-Generator-M-patches/releases/download/patch-0.2.1-r11-to-0.2.1-r12/MoWorkshop-patch-0.2.1-r11-to-0.2.1-r12.zip) | 30.48 MB | `62e9ed48098b…` |
 | `0.2.1-r10` → `0.2.1-r11` | [`MoWorkshop-patch-0.2.1-r10-to-0.2.1-r11.zip`](https://github.com/118coder/TRPG-Replay-Generator-M-patches/releases/download/patch-0.2.1-r10-to-0.2.1-r11/MoWorkshop-patch-0.2.1-r10-to-0.2.1-r11.zip) | 23 KB | `225738e87f8d…` |
-| `0.2.1-r9` → `0.2.1-r10` | [`MoWorkshop-patch-0.2.1-r9-to-0.2.1-r10.zip`](https://github.com/118coder/TRPG-Replay-Generator-M-patches/releases/download/patch-0.2.1-r9-to-0.2.1-r10/MoWorkshop-patch-0.2.1-r9-to-0.2.1-r10.zip) | 26 KB | `32fa100ca2b5…` |
 
 ## 使用说明
 
